@@ -1,0 +1,26 @@
+{
+	"id": "cfbcd2eb-dfbf-f011-8195-0022489a75ff",
+	"createdAt": "2025-11-12T15:54:51.370Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"globalScripts": [],
+	"externalModules": [],
+	"entitySets": [],
+	"agents": [],
+	"apis": [],
+	"name": "ScriptGuardrail",
+	"ver": "25.11.12.1600",
+	"description": null,
+	"folder": "",
+	"content": "file:///content.js",
+	"useAsGlobalScript": false,
+	"lastRunSuccessful": true,
+	"isTypescript": false,
+	"language": "javascript",
+	"jsscriptGroup": "d7bb018e-29af-f011-8e61-000d3ad9ea9a",
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"jsscriptGroupObj": {
+		"id": "d7bb018e-29af-f011-8e61-000d3ad9ea9a",
+		"name": "AgentTest",
+		"ver": "25.11.17.1204"
+	}
+}

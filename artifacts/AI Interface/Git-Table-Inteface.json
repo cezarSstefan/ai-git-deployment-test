@@ -1,0 +1,128 @@
+{
+	"id": "63ae0819-adc3-f011-8194-000d3ab36af7",
+	"createdAt": "2025-11-17T12:01:11.076Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"entityId": "5EE4B0EA-ACC3-F011-8194-000D3AB36AF7",
+		"operations": {
+			"C": {
+				"enabled": true,
+				"name": "Create",
+				"description": "Insert new records"
+			},
+			"D": {
+				"enabled": true,
+				"name": "Delete",
+				"description": "Remove records"
+			},
+			"R": {
+				"enabled": true,
+				"name": "Read",
+				"description": "Query and view records",
+				"fields": [
+					{
+						"fieldName": "id",
+						"fieldType": "uuid",
+						"isUnique": true,
+						"isNullable": false,
+						"generationStrategy": "uuid",
+						"included": true
+					},
+					{
+						"fieldName": "createdAt",
+						"fieldType": "bigint",
+						"isNullable": false,
+						"included": true
+					},
+					{
+						"fieldName": "createdBy",
+						"fieldType": "text",
+						"isNullable": false,
+						"included": true
+					},
+					{
+						"fieldName": "updatedAt",
+						"fieldType": "bigint",
+						"isNullable": false,
+						"included": true
+					},
+					{
+						"fieldName": "updatedBy",
+						"fieldType": "text",
+						"isNullable": false,
+						"included": true
+					},
+					{
+						"id": "1956199d-eb0b-4268-cd57-d74a7aecf0da",
+						"fieldName": "TicketID",
+						"fieldType": "text",
+						"isUnique": false,
+						"included": true
+					},
+					{
+						"id": "b33e70b4-7da0-4f87-b5f1-21bbee59b8e8",
+						"fieldName": "Category",
+						"fieldType": "text",
+						"isUnique": false,
+						"included": true
+					},
+					{
+						"id": "6a40cb3d-ca5f-4cb9-87c1-21f255aef075",
+						"fieldName": "Title",
+						"fieldType": "text",
+						"isUnique": false,
+						"included": true
+					},
+					{
+						"id": "e6f754bf-2dd0-4d66-9f59-52fd431ff7cc",
+						"fieldName": "Content",
+						"fieldType": "text",
+						"isUnique": false,
+						"included": true
+					}
+				]
+			},
+			"U": {
+				"enabled": true,
+				"name": "Update",
+				"description": "Modify existing records",
+				"fields": [
+					{
+						"id": "1956199d-eb0b-4268-cd57-d74a7aecf0da",
+						"fieldName": "TicketID",
+						"fieldType": "text",
+						"isUnique": false,
+						"included": true
+					},
+					{
+						"id": "b33e70b4-7da0-4f87-b5f1-21bbee59b8e8",
+						"fieldName": "Category",
+						"fieldType": "text",
+						"isUnique": false,
+						"included": true
+					},
+					{
+						"id": "6a40cb3d-ca5f-4cb9-87c1-21f255aef075",
+						"fieldName": "Title",
+						"fieldType": "text",
+						"isUnique": false,
+						"included": true
+					},
+					{
+						"id": "e6f754bf-2dd0-4d66-9f59-52fd431ff7cc",
+						"fieldName": "Content",
+						"fieldType": "text",
+						"isUnique": false,
+						"included": false
+					}
+				]
+			}
+		}
+	},
+	"name": "Git-Table-Inteface",
+	"ver": "25.11.17.1201",
+	"version": null,
+	"description": "Table description",
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"type": "TABLE"
+}

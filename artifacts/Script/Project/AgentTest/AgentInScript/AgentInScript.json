@@ -1,0 +1,27 @@
+{
+	"id": "427fb996-29af-f011-8e61-000d3ad9ea9a",
+	"createdAt": "2025-10-22T09:29:21.583Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"globalScripts": [],
+	"externalModules": [],
+	"entitySets": [],
+	"agents": [
+		{
+			"id": "3bc04ebf-7aaa-f011-8e61-000d3ab674a1",
+			"name": "MyNewAgent",
+			"contextname": "MyNewAgent"
+		}
+	],
+	"apis": [],
+	"name": "AgentInScript",
+	"ver": "25.10.23.1303",
+	"description": null,
+	"folder": "",
+	"content": "file:///content.js",
+	"useAsGlobalScript": false,
+	"lastRunSuccessful": true,
+	"isTypescript": false,
+	"language": "javascript",
+	"jsscriptGroup": "d7bb018e-29af-f011-8e61-000d3ad9ea9a",
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7"
+}

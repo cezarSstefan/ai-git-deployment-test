@@ -1,0 +1,29 @@
+{
+	"id": "13d23e41-48ab-f011-8e61-000d3ab674a1",
+	"createdAt": "2025-10-17T10:58:54.073Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"denyOnError": true
+	},
+	"name": "GitBlockNonNeptuneContent",
+	"ver": "25.11.17.1203",
+	"version": null,
+	"description": "Block non Neptune related content",
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"model": "19172874-45ba-f011-8194-0022489bf196",
+	"script": null,
+	"rulesengine": null,
+	"type": "llm",
+	"prompts": [
+		{
+			"id": "920a2455-48ab-f011-8e61-000d3ab674a1",
+			"name": "920A2455-48AB-F011-8E61-000D3AB674A1",
+			"ver": null
+		},
+		{
+			"id": "2948abc2-48ab-f011-8e61-000d3ab674a1",
+			"name": "2948ABC2-48AB-F011-8E61-000D3AB674A1",
+			"ver": null
+		}
+	]
+}

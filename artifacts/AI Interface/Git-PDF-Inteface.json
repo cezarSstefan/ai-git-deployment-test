@@ -1,0 +1,14 @@
+{
+	"id": "68190fcd-acc3-f011-8194-000d3ab36af7",
+	"createdAt": "2025-11-17T11:59:00.083Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"pdfId": "92E902B4-ACC3-F011-8194-000D3AB36AF7"
+	},
+	"name": "Git-PDF-Inteface",
+	"ver": "25.11.17.1159",
+	"version": null,
+	"description": "PDF description",
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"type": "PDF"
+}

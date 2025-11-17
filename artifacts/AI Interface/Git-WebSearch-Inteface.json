@@ -1,0 +1,22 @@
+{
+	"id": "dba56d38-adc3-f011-8194-000d3ab36af7",
+	"createdAt": "2025-11-17T12:02:00.413Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"numResults": 5,
+		"context": true,
+		"maxCharactersContext": 1000,
+		"summary": true,
+		"text": true,
+		"maxCharactersText": 1000,
+		"excludeDomains": [
+			"mydomain.com"
+		]
+	},
+	"name": "Git-WebSearch-Inteface",
+	"ver": "25.11.17.1202",
+	"version": null,
+	"description": "WebSearch description",
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"type": "WEBSEARCH"
+}

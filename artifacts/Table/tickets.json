@@ -1,0 +1,49 @@
+{
+	"id": "5ee4b0ea-acc3-f011-8194-000d3ab36af7",
+	"createdAt": "2025-11-17T11:59:50.966Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"fields": [
+		{
+			"id": "1956199d-eb0b-4268-cd57-d74a7aecf0da",
+			"fieldName": "TicketID",
+			"fieldType": "text",
+			"isUnique": false
+		},
+		{
+			"id": "b33e70b4-7da0-4f87-b5f1-21bbee59b8e8",
+			"fieldName": "Category",
+			"fieldType": "text",
+			"isUnique": false
+		},
+		{
+			"id": "6a40cb3d-ca5f-4cb9-87c1-21f255aef075",
+			"fieldName": "Title",
+			"fieldType": "text",
+			"isUnique": false
+		},
+		{
+			"id": "e6f754bf-2dd0-4d66-9f59-52fd431ff7cc",
+			"fieldName": "Content",
+			"fieldType": "text",
+			"isUnique": false
+		}
+	],
+	"indices": [],
+	"foreignKeys": [],
+	"vectorStoreConfig": {},
+	"name": "tickets",
+	"description": null,
+	"ver": "25.11.17.1212",
+	"enableAudit": false,
+	"includeDataInPackage": false,
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"generationStrategy": "uuid",
+	"rolesRead": [
+		{
+			"id": "80b5ca71-518a-ef11-8474-000d3ab844f9",
+			"name": "Admin",
+			"ver": "25.10.23.1438"
+		}
+	],
+	"rolesWrite": []
+}

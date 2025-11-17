@@ -1,0 +1,28 @@
+{
+	"id": "7b45f85c-acc3-f011-8194-000d3ab36af7",
+	"createdAt": "2025-11-17T11:55:58.523Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"serverScript": "427fb996-29af-f011-8e61-000d3ad9ea9a",
+		"parameters": {
+			"test1": {
+				"description": "1",
+				"type": "string"
+			},
+			"test2": {
+				"description": "2",
+				"type": "string"
+			},
+			"test3": {
+				"description": "3",
+				"type": "string"
+			}
+		}
+	},
+	"name": "Git-Script-Interface",
+	"ver": "25.11.17.1156",
+	"version": null,
+	"description": "Script instructions",
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"type": "SCRIPT"
+}

@@ -1,0 +1,26 @@
+{
+	"id": "7913e473-d3b3-f011-8e61-002248995116",
+	"createdAt": "2025-10-28T07:55:22.250Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"globalScripts": [],
+	"externalModules": [],
+	"entitySets": [],
+	"agents": [],
+	"apis": [],
+	"name": "pre-processing script",
+	"ver": "25.10.28.1103",
+	"description": null,
+	"folder": "",
+	"content": "file:///content.js",
+	"useAsGlobalScript": false,
+	"lastRunSuccessful": true,
+	"isTypescript": false,
+	"language": "javascript",
+	"jsscriptGroup": "d7bb018e-29af-f011-8e61-000d3ad9ea9a",
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"jsscriptGroupObj": {
+		"id": "d7bb018e-29af-f011-8e61-000d3ad9ea9a",
+		"name": "AgentTest",
+		"ver": "25.11.17.1204"
+	}
+}

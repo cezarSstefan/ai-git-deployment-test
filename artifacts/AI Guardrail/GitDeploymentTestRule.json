@@ -1,0 +1,18 @@
+{
+	"id": "1848cecb-7ec1-f011-8195-002248996c70",
+	"createdAt": "2025-11-14T17:24:38.823Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"denyOnError": true
+	},
+	"name": "GitDeploymentTestRule",
+	"ver": "25.11.17.1205",
+	"version": null,
+	"description": null,
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"model": null,
+	"script": null,
+	"rulesengine": "3d9acc55-4cab-f011-8e61-000d3ab674a1",
+	"type": "rule_based",
+	"prompts": []
+}

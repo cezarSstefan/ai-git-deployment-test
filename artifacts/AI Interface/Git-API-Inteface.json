@@ -1,0 +1,15 @@
+{
+	"id": "4ad6264d-acc3-f011-8194-000d3ab36af7",
+	"createdAt": "2025-11-17T11:55:25.476Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"apiId": "AD23BD4E-20D3-EF11-88D0-000D3AB39F9E",
+		"operationId": "8BCA3878-600D-4D75-83E1-BD997AF488FB"
+	},
+	"name": "Git-API-Inteface",
+	"ver": "25.11.17.1155",
+	"version": null,
+	"description": "API description",
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"type": "API"
+}

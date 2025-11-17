@@ -1,0 +1,116 @@
+{
+	"id": "4158bace-adc3-f011-8194-000d3ab36af7",
+	"createdAt": "2025-11-17T12:06:15.903Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"modelConfig": {
+			"response_format": "text",
+			"temperature": 1.84,
+			"schema": {},
+			"lastMessages": 5
+		},
+		"vectorConfig": {
+			"k": 1,
+			"threshold": 0.8
+		},
+		"onlyMetadata": false,
+		"provider": {},
+		"preScript": "7913e473-d3b3-f011-8e61-002248995116",
+		"maxSteps": 5
+	},
+	"name": "Git-Deployment-Agent",
+	"ver": "25.11.17.1207",
+	"version": null,
+	"description": null,
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"model": "19172874-45ba-f011-8194-0022489bf196",
+	"localMCPConnections": [],
+	"remoteMCPConnections": [
+		{
+			"id": "6eda4c24-a8b8-f011-8e61-002248a010fd",
+			"name": "Geko-Test2",
+			"ver": "25.11.17.1207"
+		}
+	],
+	"roles": [],
+	"tools": [
+		{
+			"id": "dba56d38-adc3-f011-8194-000d3ab36af7",
+			"name": "Git-WebSearch-Inteface",
+			"ver": "25.11.17.1202"
+		},
+		{
+			"id": "7b45f85c-acc3-f011-8194-000d3ab36af7",
+			"name": "Git-Script-Interface",
+			"ver": "25.11.17.1156"
+		},
+		{
+			"id": "68190fcd-acc3-f011-8194-000d3ab36af7",
+			"name": "Git-PDF-Inteface",
+			"ver": "25.11.17.1159"
+		},
+		{
+			"id": "63ae0819-adc3-f011-8194-000d3ab36af7",
+			"name": "Git-Table-Inteface",
+			"ver": "25.11.17.1201"
+		},
+		{
+			"id": "4ad6264d-acc3-f011-8194-000d3ab36af7",
+			"name": "Git-API-Inteface",
+			"ver": "25.11.17.1155"
+		},
+		{
+			"id": "0df8a07a-acc3-f011-8194-000d3ab36af7",
+			"name": "Git-Email-Inteface",
+			"ver": "25.11.17.1157"
+		}
+	],
+	"tableSources": [
+		{
+			"id": "5ee4b0ea-acc3-f011-8194-000d3ab36af7",
+			"name": "tickets",
+			"ver": "25.11.17.1212"
+		}
+	],
+	"outputGuardrailsMap": [
+		{
+			"agentID": "4158BACE-ADC3-F011-8194-000D3AB36AF7",
+			"guardrailID": "1848CECB-7EC1-F011-8195-002248996C70",
+			"position": 2
+		},
+		{
+			"agentID": "4158BACE-ADC3-F011-8194-000D3AB36AF7",
+			"guardrailID": "87A38FF0-4BAB-F011-8E61-000D3AB674A1",
+			"position": 1
+		},
+		{
+			"agentID": "4158BACE-ADC3-F011-8194-000D3AB36AF7",
+			"guardrailID": "13D23E41-48AB-F011-8E61-000D3AB674A1",
+			"position": 0
+		}
+	],
+	"inputGuardrailsMap": [
+		{
+			"agentID": "4158BACE-ADC3-F011-8194-000D3AB36AF7",
+			"guardrailID": "1848CECB-7EC1-F011-8195-002248996C70",
+			"position": 2
+		},
+		{
+			"agentID": "4158BACE-ADC3-F011-8194-000D3AB36AF7",
+			"guardrailID": "87A38FF0-4BAB-F011-8E61-000D3AB674A1",
+			"position": 1
+		},
+		{
+			"agentID": "4158BACE-ADC3-F011-8194-000D3AB36AF7",
+			"guardrailID": "13D23E41-48AB-F011-8E61-000D3AB674A1",
+			"position": 0
+		}
+	],
+	"prompts": [
+		{
+			"id": "b59a9ff4-adc3-f011-8194-000d3ab36af7",
+			"name": "B59A9FF4-ADC3-F011-8194-000D3AB36AF7",
+			"ver": "25.11.17.1207"
+		}
+	]
+}

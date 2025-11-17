@@ -1,0 +1,18 @@
+{
+	"id": "87a38ff0-4bab-f011-8e61-000d3ab674a1",
+	"createdAt": "2025-10-17T11:25:13.680Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"denyOnError": true
+	},
+	"name": "GitBlockPythonContent",
+	"ver": "25.11.17.1204",
+	"version": null,
+	"description": null,
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"model": null,
+	"script": "1841eea4-4bab-f011-8e61-000d3ab674a1",
+	"rulesengine": null,
+	"type": "function",
+	"prompts": []
+}

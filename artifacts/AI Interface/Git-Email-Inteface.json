@@ -1,0 +1,14 @@
+{
+	"id": "0df8a07a-acc3-f011-8194-000d3ab36af7",
+	"createdAt": "2025-11-17T11:56:51.660Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"templateId": "6D021426-20B0-F011-8E61-000D3A67C71E"
+	},
+	"name": "Git-Email-Inteface",
+	"ver": "25.11.17.1157",
+	"version": null,
+	"description": "Email description",
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"type": "EMAIL"
+}
